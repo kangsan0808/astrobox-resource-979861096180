@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979861096180",
+    "restype": "watchface",
+    "name": "澎湃开机动画",
+    "description": "免依旧免费表盘好吧\n表盘特点：\n1-老多跳转了，自己试试吧\n2-非常非常帅气的小米澎湃开机动画3.这么好看是不是可以进群吹吹水呀(分享分享也行)\n3-如果喜欢能不能给我的帖子点个赞鼓励我继续制作免费表盘呢？\nQQ交流群：1044577290新建群没啥人，请谅解\nPS.部分素材来源于网络，侵删\n\n更新记录\nV1.0新鲜出炉\nV1.2提高帧速率(不会看的卡卡的感觉)\nV1.3修复卡路里数字偏上的问题",
+    "preview": [
+      "media/35982.png",
+      "media/35980.jpg",
+      "media/36003.png"
+    ],
+    "icon": "media/35979.jpg",
+    "cover": "media/35999.png",
+    "author": [
+      {
+        "name": "Kangsan",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/userupload_00828290f7694e2e885ed26dbd2ea73a_澎湃开机动态V1.2.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
